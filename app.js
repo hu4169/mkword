@@ -361,55 +361,55 @@
       code: "00", title: "初始白模", kicker: "BLOCKOUT", badge: "00 · 白模",
       desc: "只有体块：地形、湖、房屋、人物和码头。关掉所有倒角，统一暖灰黏土，用软棚光先把比例与轮廓搭稳。",
       facts: ["无倒角", "暖灰黏土", "软棚光"],
-      image: "/mkword/assets/web/stage_00.webp", alt: "第 00 步：初始白模，只有体块与比例"
+      image: "assets/web/stage_00.webp", alt: "第 00 步：初始白模，只有体块与比例"
     },
     {
       code: "01", title: "一些倒角，增加受光面", kicker: "BEVEL", badge: "01 · 倒角",
       desc: "所有硬表面与角色加上 Bevel 倒角：屋顶板、窗框、人物肩线和帽檐出现细窄高光带。黏土材质保留，方便一眼看清几何变化。",
       facts: ["Bevel 2–4 段", "宽度 0.02–0.17", "加权法线"],
-      image: "/mkword/assets/web/stage_01.webp", alt: "第 01 步：倒角后的黏土白模，屋顶、窗框与人物边缘出现受光带"
+      image: "assets/web/stage_01.webp", alt: "第 01 步：倒角后的黏土白模，屋顶、窗框与人物边缘出现受光带"
     },
     {
       code: "02", title: "明确主光，保留暗部", kicker: "KEY LIGHT", badge: "02 · 主光",
       desc: "回到星海。左前上方的暖色太阳成为唯一主光，压低环境光；右侧与底部的暗部被保留下来，只由宇宙冷光轻轻托住。",
       facts: ["暖色太阳主光", "2.8° 光影", "环境光 0.40"],
-      image: "/mkword/assets/web/stage_02.webp", alt: "第 02 步：暖色主光下的黏土白模，暗部清晰"
+      image: "assets/web/stage_02.webp", alt: "第 02 步：暖色主光下的黏土白模，暗部清晰"
     },
     {
       code: "03", title: "加强接触位置的层次", kicker: "CONTACT", badge: "03 · 接触",
       desc: "给材质加入环境遮蔽节点，同时让石基、台阶、树根、鞋底和岩石真实落地。墙脚、屋檐下与角色脚边的接触暗部变深，物体不再有漂浮感。",
       facts: ["AO 8 采样", "接触距离 1.05", "墙脚 / 树根 / 鞋底"],
-      image: "/mkword/assets/web/stage_03.webp", alt: "第 03 步：加入接触遮蔽后的黏土白模"
+      image: "assets/web/stage_03.webp", alt: "第 03 步：加入接触遮蔽后的黏土白模"
     },
     {
       code: "04", title: "区分一下粗糙度与反射", kicker: "MATERIALS", badge: "04 · 材质",
       desc: "草地、雪、岩石、陶瓦、玻璃、金属与布料各自拥有不同的粗糙度、金属度和清漆。窗户暂时是深色反光玻璃，水面仍是低反射的哑光蓝。",
       facts: ["粗糙度 0.06–0.88", "金属度 0.82+", "清漆 / Sheen / 布料"],
-      image: "/mkword/assets/web/stage_04.webp", alt: "第 04 步：引入 PBR 材质后的彩色星球，水面仍是哑光"
+      image: "assets/web/stage_04.webp", alt: "第 04 步：引入 PBR 材质后的彩色星球，水面仍是哑光"
     },
     {
       code: "05", title: "为水面添加波纹、反射与边缘过渡", kicker: "WATER", badge: "05 · 水面",
       desc: "深度顶点色把浅滩染成青绿、湖心压成靛蓝；Wave 与 Noise 两层法线叠加低粗糙度清漆反射，岸线生成渐隐泡沫带，船与灯柱旁出现涟漪环。",
       facts: ["法线层 × 2", "水深 0–1.25", "岸线泡沫 + 涟漪"],
-      image: "/mkword/assets/web/stage_05.webp", alt: "第 05 步：水面出现波纹、反射、深浅水色与岸线泡沫"
+      image: "assets/web/stage_05.webp", alt: "第 05 步：水面出现波纹、反射、深浅水色与岸线泡沫"
     },
     {
       code: "06", title: "统一风格，拉开疏密", kicker: "STYLE & DENSITY", badge: "06 · 疏密",
       desc: "地形切到最终配色；山脚与湖岸用聚簇森林、灌木和岩石压密，中央草甸刻意留白。加入野花、草簇、四朵积木云、CAFÉ 招牌与冷色大气辉光。",
       facts: ["35 棵树", "42 朵野花", "聚簇 × 留白"],
-      image: "/mkword/assets/web/stage_06.webp", alt: "第 06 步：加入森林、花甸、云朵与大气辉光后的星球"
+      image: "assets/web/stage_06.webp", alt: "第 06 步：加入森林、花甸、云朵与大气辉光后的星球"
     },
     {
       code: "07", title: "统一冷暖与饱和度", kicker: "COLOR GRADE", badge: "07 · 调色",
       desc: "Color Balance 让暗部偏冷、高光偏暖，Hue/Sat 提起饱和度与明度，轻加对比；散落的颜色被收进同一个蓝夜与暖橙的故事里。",
       facts: ["冷暗部 / 暖高光", "Sat 1.065", "对比 +2.0"],
-      image: "/mkword/assets/web/stage_07.webp", alt: "第 07 步：统一冷暖与饱和度后的深蓝夜色星球"
+      image: "assets/web/stage_07.webp", alt: "第 07 步：统一冷暖与饱和度后的深蓝夜色星球"
     },
     {
       code: "08", title: "开远近补足局部光", kicker: "LIGHTING", badge: "08 · 灯光",
       desc: "窗、门灯、路桩灯、码头灯、篝火和远岸晶灯全部点亮；近景暖色补光提亮人脸，远景冷色轮廓与侧补光把暗部从星空里托出来，再加一点 Bloom。",
       facts: ["16 盏灯", "暖近光 × 冷远光", "Bloom 0.24"],
-      image: "/mkword/assets/web/stage_08.webp", alt: "第 08 步：点亮窗灯、路灯、篝火与远岸晶灯后的最终星球"
+      image: "assets/web/stage_08.webp", alt: "第 08 步：点亮窗灯、路灯、篝火与远岸晶灯后的最终星球"
     }
   ];
 
