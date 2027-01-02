@@ -5,7 +5,7 @@
 ## 打开网站（本机预览）
 
 1. 它会在本机启动一个静态服务器，并自动打开浏览器。
-2. 地址：(https://hu4169.github.io/mkword/)。
+2. 地址：[(https://hu4169.github.io/mkword/)。](https://hu4169.github.io/mkword/)
 > 网站全部使用**相对路径**：除了通过本机服务器，直接双击 `index.html` 也能看到图片；上传到 GitHub Pages 后，无论仓库叫什么、部署在 `/mkword/` 还是其他子路径，都能正常显示。
 
 ## 上传到 GitHub Pages
