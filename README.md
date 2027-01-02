@@ -5,15 +5,7 @@
 ## 打开网站（本机预览）
 
 1. 它会在本机启动一个静态服务器，并自动打开浏览器。
-2. 地址：[<http://127.0.0.1:7413/>](https://hu4169.github.io/mkword/)。如果端口已被占用，说明服务已在运行，直接打开地址即可。
-3. 停止服务：关闭最小化的 **StarSprout Web Server** 命令行窗口；也可以在该窗口按 `Ctrl+C`。
-
-也可以手动启动（在项目目录中执行）：
-
-```powershell
-python -m http.server 7413 --bind 127.0.0.1
-```
-
+2. 地址：(https://hu4169.github.io/mkword/)。
 > 网站全部使用**相对路径**：除了通过本机服务器，直接双击 `index.html` 也能看到图片；上传到 GitHub Pages 后，无论仓库叫什么、部署在 `/mkword/` 还是其他子路径，都能正常显示。
 
 ## 上传到 GitHub Pages
